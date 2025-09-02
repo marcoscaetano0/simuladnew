@@ -1,0 +1,39 @@
+.C img{
+    height: 170px;
+    width: 170px;
+}
+.header{
+    width: 100%;
+    height:200px;
+    background: bisque;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-style: outset;
+    border-color: blue;
+}
+.Java img{
+    height: 170px;
+    width: 170px;
+}
+
+.Cabeca{
+    height: 90px;
+    width: 100%;
+    display: inline;
+    background: rgba(49, 110, 223, 0.733);
+}
+.Cabeca p{
+    display: inline;
+    position: relative;
+    top: 30%;
+    font-size: 15pt;
+    padding: 300px;
+    color: darkred;
+}
+
+.Introduction{
+    position: relative;
+    top: 20px;
+    left: 900px;
+}
